@@ -94,4 +94,6 @@ Me gusta que las cosas estén bien hechas. Tanto el código como el resultado fi
 
 <p align="center">
   <sub>Detallista por naturaleza</sub>
+  <br/>
+  <sub>Esta es mi cuenta actual. La anterior (FatimaGarM) ya no está activa.</sub>
 </p>
