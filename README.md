@@ -1,0 +1,97 @@
+<p align="center">
+  <img src="header.svg" alt="Fátima García Muriana — Desarrolladora Web Junior" width="800"/>
+</p>
+
+<br/>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/fatimagarciamuriana">
+    <img src="https://img.shields.io/badge/LinkedIn-fatimagarciamuriana-c9956c?style=flat-square&logo=linkedin&logoColor=white"/>
+  </a>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Disponible-Incorporación%20inmediata-b5838d?style=flat-square"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Ubicación-Sevilla-d4a574?style=flat-square"/>
+</p>
+
+<br/>
+
+---
+
+### Sobre mí
+
+Técnica Superior en DAW (Desarrollo de Aplicaciones Web) y busco mi primera oportunidad profesional como desarrolladora web junior.
+
+He hecho prácticas con código real en dos sitios:
+
+- **Aytos Berger-Levrault** · desarrollo en Java, en equipo y con SCRUM, de una aplicación de búsqueda de empleo para la Junta de Andalucía, con la base de datos MySQL diseñada desde cero.
+- **Universidad Pablo de Olavide** · mantenimiento de aplicaciones PHP, optimización de scripts MySQL y migración de Bootstrap 3 a Bootstrap 5.
+
+Además tengo en producción un **ecommerce propio**, [lowme.es](https://lowme.es), con Next.js, Supabase y Stripe.
+
+Me gusta que las cosas estén bien hechas. Tanto el código como el resultado final.
+
+<br/>
+
+---
+
+### Proyectos actuales
+
+| Proyecto | Stack | Estado |
+|---|---|---|
+| <img src="https://api.iconify.design/ph/fork-knife-light.svg?color=%23c9956c&width=20" width="20"/> [Plataforma de gestión para restaurantes con QR](https://github.com/FatimaGarciaMuriana/plataforma-gestion-restaurantes) *(proyecto final DAW)* | React · Java · Spring Boot · MySQL · Docker | Completado |
+| <img src="https://api.iconify.design/ph/chart-line-up-light.svg?color=%23c9956c&width=20" width="20"/> [GitHub Repo Insights](https://github.com/FatimaGarciaMuriana/github-repo-insights) · [demo](https://github-repo-insights.vercel.app) | Next.js · React · TypeScript · Recharts | Completado |
+| <img src="https://api.iconify.design/ph/shopping-bag-open-light.svg?color=%23c9956c&width=20" width="20"/> [Ecommerce personal](https://lowme.es) | Next.js · TypeScript · Tailwind CSS · Supabase · Stripe | Publicado |
+| <img src="https://api.iconify.design/ph/pen-nib-light.svg?color=%23c9956c&width=20" width="20"/> [Portfolio web personal](https://github.com/FatimaGarciaMuriana/portfolio) · [web](https://fatimagarcia.vercel.app) | Next.js · React · TypeScript · Responsive Design | Publicado |
+
+<br/>
+
+---
+
+### Tecnologías
+
+**Frontend**
+
+<p>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+</p>
+
+**Backend**
+
+<p>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white"/>
+</p>
+
+**Herramientas**
+
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/SCRUM-5c3d2e?style=flat-square"/>
+<img src="https://img.shields.io/badge/KANBAN-8c5e45?style=flat-square"/>
+</p>
+
+<br/>
+
+---
+
+<p align="center">
+  <sub>Detallista por naturaleza</sub>
+</p>
